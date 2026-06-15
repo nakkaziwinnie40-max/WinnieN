@@ -1,0 +1,72 @@
+*{
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+
+
+#Home{
+background-color: rgb(244, 250, 223);
+height: 90vh;
+}
+#About{
+  background-color:rgb(150, 167, 150);
+ height: 56vh;
+}
+#Courses{
+    background-color:blanchedalmond;
+    height: 60vh;
+}
+
+.logo{
+    background-color: rgb(150, 172, 162);
+    height: 17vh;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 0.7cm;
+    color: antiquewhite;
+    font-weight: bolder;
+    position: sticky;
+    top: 0;
+
+}
+.Timetable{
+    text-align: center;
+}
+body{
+    background-color:rgb(137, 196, 197);
+}
+
+.Timetable{
+    text-emphasis-color: initial;
+    background-color:rgb(181, 225, 252);
+    font-size: 0.5cm;
+}
+h1,h3{
+    font-style: inherit;
+    background-color: rgb(88, 103, 149);
+    font-size: 1.5cm;
+}
+h2{
+    font-size: 1cm;
+    font-style: italic;
+    text-decoration-color: rgb(44, 36, 4);
+}
+footer{
+    font-size: 0.57cm;
+    
+}
+b{
+    font-size: 1cm;
+}
+span{
+    color: rgb(240, 5, 5);
+}
+button{
+    color: rgb(17, 18, 12);
+}
+
